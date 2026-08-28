@@ -5,3 +5,4 @@ RUN rm requirements.txt
 COPY app/ app/
 WORKDIR /app
 CMD python3 src/main.py
+EXPOSE 5000

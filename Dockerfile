@@ -4,5 +4,5 @@ RUN pip3 install --no-cache-dir -r requirements.txt
 RUN rm requirements.txt
 COPY app/ app/
 WORKDIR /app
-CMD python3 src/main.py
+ENTRYPOINT ["python3", "src/main.py"]
 EXPOSE 5000

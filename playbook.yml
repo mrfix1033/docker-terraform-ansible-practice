@@ -1,0 +1,6 @@
+- hosts: webservers
+  tasks:
+    - name: установка docker
+      apt:
+        name: docker
+        state: present
